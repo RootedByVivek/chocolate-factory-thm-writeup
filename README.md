@@ -12,8 +12,8 @@
 ## 📑 Table of Contents
 
 - [Overview](#-overview)
-- [Lab Information](#-lab-information)
-- [Tools Used](#-tools-used)
+- [Lab Information](https://github.com/RootedByVivek/chocolate-factory-thm-writeup/tree/main#%EF%B8%8F-lab-information)
+- [Tools Used](https://github.com/RootedByVivek/chocolate-factory-thm-writeup/tree/main#%EF%B8%8F-tools-used)
 - [Methodology](#-methodology)
   - [1. Reconnaissance — Nmap](#1-reconnaissance--nmap)
   - [2. Directory Brute-Forcing](#2-directory-brute-forcing)
@@ -30,8 +30,8 @@
 - [Room Questions & Answers](#-room-questions--answers)
 - [Attack Chain](#-attack-chain)
 - [Findings Summary](#-findings-summary)
-- [Remediation](#-remediation)
-- [Disclaimer](#-disclaimer)
+- [Remediation](https://github.com/RootedByVivek/chocolate-factory-thm-writeup/tree/main#%EF%B8%8F-remediation)
+- [Disclaimer](https://github.com/RootedByVivek/chocolate-factory-thm-writeup/tree/main#%EF%B8%8F-disclaimer)
 
 ---
 
